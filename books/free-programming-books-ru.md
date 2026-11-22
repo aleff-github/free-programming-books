@@ -119,6 +119,7 @@
 
 #### Работа с сетью
 
+* [Анатомия Tor](https://github.com/aleff-github/onion-routing-anatomy/blob/main/book/ru/анатомия-tor_ru_A4.pdf) (PDF) [(EPUB)](https://github.com/aleff-github/onion-routing-anatomy/blob/main/book/ru/анатомия-tor_ru.epub)
 * [Наука о Сетях](http://networksciencebook.com) - Альберто Лазло-Барабаси *( :construction: в процессе написания)*
 * [Разъяснение HTTP2](https://github.com/vlet/http2-explained/blob/master/http2.ru.pdf?raw=true) - Даниэль Штенберг (PDF)
 * [IPv6 для знатоков IPv4](https://sites.google.com/site/yartikhiy/home/ipv6book) - Ярослав Тихий (PDF, HTML, EPUB)
